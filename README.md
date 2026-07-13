@@ -8,13 +8,7 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 2. **Cohort Analysis:** How do different customer groups generate revenue?
 3. **Retention Analysis:** Which customers haven't purchased recently?
 
-## Clean Up Data
 
-**🖥️ Query**: [0_create_view.sql](0_create_view.sql)
-
-- Aggregated sales and customer data into revenue metrics
-- Calculated first purchase dates for cohort analysis
-- Created view combining transactions and customer details
 
 ## Analysis
 
