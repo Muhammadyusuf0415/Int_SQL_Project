@@ -32,9 +32,7 @@ This project explores three key business questions:
 
 **📈 Visualization**
 
-<p align="center">
-  <img src="../images/6.3_customer_segementation.png" alt="Customer Segmentation" width="40%">
-</p>
+<img src="/images/6.3_customer_segementation.png">
 
 ### Key Findings
 
