@@ -136,10 +136,6 @@ Monthly Revenue & Customer Trends (3-Month Rolling Average)
 
 ---
 
-## Acknowledgement
-
-This project was completed as part of my learning journey while following Luke Barousse's **Intermediate SQL** course on YouTube.
-
-The project concept, dataset, and learning workflow were inspired by the course. All SQL queries, analysis, visualizations, and business insights presented in this repository were completed by me while working through the course exercises.
-
-Special thanks to Luke Barousse for providing high-quality, free educational content that helped me strengthen my SQL and data analysis skills.
+> **Acknowledgement**
+>
+> This project was completed while following Luke Barousse's **Intermediate SQL** course. The overall project idea and README structure were inspired by the course materials. All SQL queries, analysis, visualizations, and conclusions presented here were completed by me as part of my learning process.
