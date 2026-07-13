@@ -1,107 +1,147 @@
 # Intermediate SQL - Sales Analysis
 
 ## Overview
-Analysis of customer behavior, retention, and lifetime value for an e-commerce company to improve customer retention and maximize revenue.
 
-## Business Questions
-1. **Customer Segmentation:** Who are our most valuable customers?
-2. **Cohort Analysis:** How do different customer groups generate revenue?
-3. **Retention Analysis:** Which customers haven't purchased recently?
+This repository contains SQL analyses completed while working through Luke Barousse's **Intermediate SQL** course on YouTube.
 
+Using an e-commerce sales dataset, I practiced writing SQL queries to solve real-world business problems, including customer segmentation, cohort analysis, and customer retention. All queries, analysis, visualizations, and business interpretations in this repository were completed by me as part of the course.
 
+---
 
-## Analysis
+## Business Objectives
 
-### 1. Customer Segmentation
+This project explores three key business questions:
 
-**🖥️ Query**: [1_customer_segmentation.sql](1_customer_segmentation.sql)
+- **Customer Segmentation:** Which customers generate the highest business value?
+- **Cohort Analysis:** How does customer revenue change across different acquisition cohorts?
+- **Customer Retention:** Which customers are at risk of churning based on their purchasing history?
 
-- Categorized customers based on total lifetime value (LTV)
-- Assigned customers to High, Mid, and Low-value segments
-- Calculated key metrics like total revenue
+---
 
-**📈 Visualization:**
+# Analysis
 
-![customer_revenue](/images/6.3_customer_segementation.png)
+## 1. Customer Segmentation
 
-📊 **Key Findings:**
-- High-value segment (25% of customers) drives 66% of revenue ($135.4M)
-- Mid-value segment (50% of customers) generates 32% of revenue ($66.6M)
-- Low-value segment (25% of customers) accounts for 2% of revenue ($4.3M)
+**🖥️ SQL Query:** [1_customer_segmentation.sql](1_customer_segmentation.sql)
 
-💡 **Business Insights**
-- High-Value (66% revenue): Offer premium membership program to 12,372 VIP customers, as losing one customer significantly impacts revenue
-- Mid-Value (32% revenue): Create upgrade paths through personalized promotions, with potential $66.6M → $135.4M revenue opportunity
-- Low-Value (2% revenue): Design re-engagement campaigns and price-sensitive promotions to increase purchase frequency
+### Analysis Performed
 
-### 2. Customer Revenue by Cohort
-**🖥️ Query**: [2_cohort_analysis.sql](2_cohort_analysis.sql)
+- Calculated Customer Lifetime Value (LTV)
+- Segmented customers into High, Mid, and Low-value groups
+- Compared revenue contribution across customer segments
 
-- Tracked revenue and customer count per cohorts
-- Cohorts were grouped by year of first purchase
-- Analyzed customer revenue at a cohort level
+**📈 Visualization**
 
-**📈 Visualization:**
+<p align="center">
+  <img src="../images/6.3_customer_segementation.png" alt="Customer Segmentation" width="40%">
+</p>
 
-> ⚠️ Note: This only includes 2 charts. 
+### Key Findings
 
-Customer Revenue by Cohort (Adjusted for time in market) - First Purchase Date 
+- High-value customers contribute approximately **66%** of total revenue.
+- Mid-value customers represent the largest portion of the customer base while contributing around **32%** of revenue.
+- Low-value customers generate only a small percentage of overall revenue.
+
+### Business Recommendations
+
+- Prioritize retention strategies for high-value customers.
+- Encourage mid-value customers to increase spending through personalized offers.
+- Develop re-engagement campaigns for low-value customers.
+
+---
+
+## 2. Customer Revenue by Cohort
+
+**🖥️ SQL Query:** [2_cohort_analysis.sql](2_cohort_analysis.sql)
+
+### Analysis Performed
+
+- Grouped customers by their first purchase year.
+- Compared customer counts and revenue across cohorts.
+- Evaluated long-term revenue trends.
+
+**📈 Visualization**
+
+> ⚠️ Only two cohort visualizations are included in this project.
+
+Customer Revenue by Cohort (Adjusted for Time in Market)
 
 ![customer_revenue](/images/5.2_customer_revenue_normalized.png)
 
-Investigate Monthly Revenue & Customer Trends (3 Month Rolling Average)
+Monthly Revenue & Customer Trends (3-Month Rolling Average)
 
 ![customer_revenue](/images/5.2_monthly_revenue_customers_3mo.png)
 
-📊 **Key Findings:**  
-- Customer revenue is declining, older cohorts (2016-2018) spent ~$2,800+, while 2024 cohort spending dropped to ~$1,970.  
-- Revenue and customers peaked in 2022-2023, but both are now trending downward in 2024.  
-- High volatility in revenue and customer count, with sharp drops in 2020 and 2024, signaling retention challenges.  
+### Key Findings
 
-💡 **Business Insights:**  
-- Boost retention & re-engagement by targeting recent cohorts (2022-2024) with personalized offers to prevent churn.  
-- Stabilize revenue fluctuations and introduce loyalty programs or subscriptions to ensure consistent spending.  
-- Investigate cohort differences by applying successful strategies from high-spending cohorts (2016-2018) to newer ones.
+- Earlier customer cohorts generated higher average revenue than more recent cohorts.
+- Revenue and customer acquisition increased through 2022–2023 before declining in 2024.
+- Customer spending varies considerably across acquisition years.
 
-### 3. Customer Retention
-🖥️ Query: [3_retention_analysis.sql](3_retention_analysis.sql)
+### Business Recommendations
 
-- Identified customers at risk of churning
-- Analyzed last purchase patterns
-- Calculated customer-specific metrics
+- Improve retention efforts for recently acquired customers.
+- Introduce loyalty initiatives to stabilize long-term revenue.
+- Apply successful strategies from older, high-performing cohorts to newer customers.
 
-**📈 Visualization:**
+---
+
+## 3. Customer Retention Analysis
+
+**🖥️ SQL Query:** [3_retention_analysis.sql](3_retention_analysis.sql)
+
+### Analysis Performed
+
+- Identified customers showing signs of churn.
+- Measured time since each customer's last purchase.
+- Calculated customer-level retention metrics.
+
+**📈 Visualization**
 
 ![customer_revenue](/images/7.3_customer_churn_cohort_year.png)
 
-📊 **Key Findings:**  
-- Cohort churn stabilizes at ~90% after 2-3 years, indicating a predictable long-term retention pattern.  
-- Retention rates are consistently low (8-10%) across all cohorts, suggesting retention issues are systemic rather than specific to certain years.  
-- Newer cohorts (2022-2023) show similar churn trajectories, signaling that without intervention, future cohorts will follow the same pattern.  
+### Key Findings
 
-💡 **Business Insights:**  
-- Strengthen early engagement strategies to target the first 1-2 years with onboarding incentives, loyalty rewards, and personalized offers to improve long-term retention.  
-- Re-engage high-value churned customers by focusing on targeted win-back campaigns rather than broad retention efforts, as reactivating valuable users may yield higher ROI.  
-- Predict & preempt churn risk and use customer-specific warning indicators to proactively intervene with at-risk users before they lapse.
+- Customer churn follows a similar pattern across cohorts.
+- Retention rates remain relatively low over time.
+- Recent cohorts exhibit trends similar to previous customer groups.
 
-## Strategic Recommendations
+### Business Recommendations
 
-1. **Customer Value Optimization** (Customer Segmentation)
-   - Launch VIP program for 12,372 high-value customers (66% revenue)
-   - Create personalized upgrade paths for mid-value segment ($66.6M → $135.4M opportunity)
-   - Design price-sensitive promotions for low-value segment to increase purchase frequency
+- Focus on improving customer engagement during the first years after acquisition.
+- Develop targeted win-back campaigns for valuable inactive customers.
+- Monitor customer behavior to identify churn risk earlier.
 
-2. **Cohort Performance Strategy** (Customer Revenue by Cohort)
-   - Target 2022-2024 cohorts with personalized re-engagement offers
-   - Implement loyalty/subscription programs to stabilize revenue fluctuations
-   - Apply successful strategies from high-spending 2016-2018 cohorts to newer customers
+---
 
-3. **Retention & Churn Prevention** (Customer Retention)
-   - Strengthen first 1-2 year engagement with onboarding incentives and loyalty rewards
-   - Focus on targeted win-back campaigns for high-value churned customers
-   - Implement proactive intervention system for at-risk customers before they lapse
+# Skills Demonstrated
+
+- SQL Query Writing
+- Common Table Expressions (CTEs)
+- Window Functions
+- Aggregate Functions
+- Cohort Analysis
+- Customer Segmentation
+- Customer Retention Analysis
+- Business Insight Generation
+- PostgreSQL
+
+---
 
 ## Technical Details
-- **Database:** PostgreSQL
-- **Analysis Tools:** PostgreSQL, Dbeaver
-- **Visualization:** ChatGPT
+
+| Category | Tools |
+|----------|------|
+| Database | PostgreSQL |
+| SQL Client | DBeaver |
+| Visualization | ChatGPT |
+
+---
+
+## Acknowledgement
+
+This project was completed as part of my learning journey while following Luke Barousse's **Intermediate SQL** course on YouTube.
+
+The project concept, dataset, and learning workflow were inspired by the course. All SQL queries, analysis, visualizations, and business insights presented in this repository were completed by me while working through the course exercises.
+
+Special thanks to Luke Barousse for providing high-quality, free educational content that helped me strengthen my SQL and data analysis skills.
