@@ -32,9 +32,7 @@ This project explores three key business questions:
 
 **📈 Visualization**
 
-<p align="center">
-  <img src="../images/6.3_customer_segementation.png" alt="Customer Segmentation" width="40%">
-</p>
+<img src="/images/6.3_customer_segementation.png" width="350" alt="CustomerSegmentation">
 
 ### Key Findings
 
@@ -66,11 +64,11 @@ This project explores three key business questions:
 
 Customer Revenue by Cohort (Adjusted for Time in Market)
 
-![customer_revenue](/images/5.2_customer_revenue_normalized.png)
+<img src="/images/5.2_customer_revenue_normalized.png" width="350" alt="CustomerSegmentation">
 
 Monthly Revenue & Customer Trends (3-Month Rolling Average)
 
-![customer_revenue](/images/5.2_monthly_revenue_customers_3mo.png)
+<img src="/images/5.2_monthly_revenue_customers_3mo.png" width="350" alt="CustomerSegmentation">
 
 ### Key Findings
 
@@ -98,7 +96,7 @@ Monthly Revenue & Customer Trends (3-Month Rolling Average)
 
 **📈 Visualization**
 
-![customer_revenue](/images/7.3_customer_churn_cohort_year.png)
+<img src="/images/7.3_customer_churn_cohort_year.png" width="350" alt="CustomerSegmentation">
 
 ### Key Findings
 
